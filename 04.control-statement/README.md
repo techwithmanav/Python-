@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Mahee Ajay Shanker
+# 👋 Hey, I'm Manav Chaudhary
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Student+Developer;Python+Enthusiast;Web+Development+Learner;Building+%7C+Learning+%7C+Improving" alt="Typing SVG">
 
